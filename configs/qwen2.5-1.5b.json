@@ -1,0 +1,18 @@
+{
+  "base_model": "Qwen/Qwen2.5-1.5B-Instruct",
+  "variants": [
+    {"name": "bf16", "model": "mlx-community/Qwen2.5-1.5B-Instruct-bf16", "format": "bf16", "baseline": true},
+    {"name": "mlx-int8", "model": "mlx-community/Qwen2.5-1.5B-Instruct-8bit", "format": "mlx-int8"},
+    {"name": "mlx-int4", "model": "mlx-community/Qwen2.5-1.5B-Instruct-4bit", "format": "mlx-int4"},
+    {"name": "awq-int4", "model": "Qwen/Qwen2.5-1.5B-Instruct-AWQ", "format": "awq-int4"},
+    {"name": "gguf-q8_0", "model": "Qwen/Qwen2.5-1.5B-Instruct-GGUF:Q8_0", "format": "gguf-q8_0", "tokenizer": "Qwen/Qwen2.5-1.5B-Instruct"},
+    {"name": "gguf-q4_k_m", "model": "Qwen/Qwen2.5-1.5B-Instruct-GGUF:Q4_K_M", "format": "gguf-q4_k_m", "tokenizer": "Qwen/Qwen2.5-1.5B-Instruct"}
+  ],
+  "batch_sizes": [1, 8, 32, 64],
+  "output_tokens": 256,
+  "repeats": 3,
+  "quality_max_tokens": 512,
+  "max_model_len": 2048,
+  "serve_concurrency": [1, 4, 16],
+  "serve_requests": 64
+}

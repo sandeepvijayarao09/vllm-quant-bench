@@ -1,0 +1,15 @@
+{
+  "base_model": "Qwen/Qwen2.5-0.5B-Instruct",
+  "variants": [
+    {"name": "bf16", "model": "mlx-community/Qwen2.5-0.5B-Instruct-bf16", "format": "bf16", "baseline": true},
+    {"name": "mlx-int4", "model": "mlx-community/Qwen2.5-0.5B-Instruct-4bit", "format": "mlx-int4"}
+  ],
+  "batch_sizes": [1, 4],
+  "output_tokens": 32,
+  "repeats": 2,
+  "quality_limit": 20,
+  "quality_max_tokens": 256,
+  "max_model_len": 1024,
+  "serve_concurrency": [1, 4],
+  "serve_requests": 8
+}

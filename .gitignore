@@ -1,0 +1,9 @@
+.venv/
+.cache/
+build-src/
+__pycache__/
+*.pyc
+.pytest_cache/
+results/logs/
+.DS_Store
+*.egg-info/
