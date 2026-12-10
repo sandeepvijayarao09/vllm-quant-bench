@@ -1,0 +1,10 @@
+cff-version: 1.2.0
+message: "If you use this software, please cite it as below."
+title: "vllm-quant-bench: what weight quantization buys and costs in vLLM"
+authors:
+  - family-names: Vijayarao
+    given-names: Sai Sandeep Kumar
+type: software
+license: MIT
+version: 0.1.0
+repository-code: "https://github.com/sandeepvijayarao09/vllm-quant-bench"
